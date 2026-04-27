@@ -1,0 +1,1850 @@
+2026-04-13 15:53:44,466 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 15:57:15,168 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 15:57:15,555 INFO Received 3 Telegram update(s).
+2026-04-13 15:57:15,555 INFO Received message chat=5035609773 text=indeed
+2026-04-13 15:57:15,923 INFO Sent Indeed links to chat=5035609773
+2026-04-13 15:57:15,923 INFO Received message chat=5035609773 text=job
+2026-04-13 15:57:38,919 INFO Sent LinkedIn jobs to chat=5035609773 count=63
+2026-04-13 15:57:38,919 INFO Received message chat=5035609773 text=/job
+2026-04-13 15:58:01,624 INFO Sent LinkedIn jobs to chat=5035609773 count=64
+2026-04-13 16:00:05,525 INFO Received 1 Telegram update(s).
+2026-04-13 16:00:05,525 INFO Received message chat=5035609773 text=/start
+2026-04-13 16:33:08,301 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 16:38:52,582 INFO Received 1 Telegram update(s).
+2026-04-13 16:38:52,582 INFO Received message chat=5035609773 text=/delete
+2026-04-13 16:38:53,426 INFO HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-04-13 16:38:53,426 ERROR Bot error.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 740, in main
+    deleted_count = 0
+                ^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 714, in handle_update
+    for entry in entries:
+        ^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 702, in handle_message
+    if not action_id:
+  File "D:\New project\telegram_pager_bot.py", line 623, in handle_natural_language_request
+    ),
+       
+  File "D:\New project\telegram_pager_bot.py", line 432, in plan_action
+    "Fetch today's LinkedIn Data Scientist and Data Analyst jobs.",
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\resources\responses\responses.py", line 898, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1314, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1087, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-f2de0*******************************************************73a5. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-04-13 16:39:02,904 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 16:39:31,282 INFO Received 1 Telegram update(s).
+2026-04-13 16:39:31,283 INFO Received message chat=5035609773 text=delete
+2026-04-13 16:39:31,651 INFO Cleared transcript and pending actions. Deleted 1 tracked messages.
+2026-04-13 16:39:41,983 INFO Received 1 Telegram update(s).
+2026-04-13 16:39:41,983 INFO Received message chat=5035609773 text=delete
+2026-04-13 16:39:42,343 INFO Cleared transcript and pending actions. Deleted 1 tracked messages.
+2026-04-13 16:39:53,531 INFO Received 1 Telegram update(s).
+2026-04-13 16:39:53,532 INFO Received message chat=5035609773 text=/delete
+2026-04-13 16:39:53,990 INFO Cleared transcript and pending actions. Deleted 1 tracked messages.
+2026-04-13 16:41:17,760 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 16:41:50,708 INFO Received 1 Telegram update(s).
+2026-04-13 16:41:50,708 INFO Received message chat=5035609773 text=job
+2026-04-13 16:42:13,095 INFO Sent LinkedIn jobs to chat=5035609773 count=65
+2026-04-13 16:42:35,930 INFO Received 1 Telegram update(s).
+2026-04-13 16:42:35,931 INFO Received message chat=5035609773 text=delete
+2026-04-13 16:42:38,162 INFO Cleared transcript and pending actions. Deleted 6 tracked messages.
+2026-04-13 16:42:58,824 INFO Received 1 Telegram update(s).
+2026-04-13 16:42:58,825 INFO Received message chat=5035609773 text=帮我电脑打开b站网页
+2026-04-13 16:42:59,603 INFO HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-04-13 16:42:59,604 ERROR Bot error.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 905, in main
+    handle_update(project_root, config, runtime_config, client, update)
+  File "D:\New project\telegram_pager_bot.py", line 879, in handle_update
+    handle_message(project_root, config, runtime_config, client, message)
+  File "D:\New project\telegram_pager_bot.py", line 867, in handle_message
+    handle_natural_language_request(project_root, config, runtime_config, client, chat_id, text)
+  File "D:\New project\telegram_pager_bot.py", line 764, in handle_natural_language_request
+    action = plan_action(client, runtime_config, text)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 524, in plan_action
+    response = client.responses.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\resources\responses\responses.py", line 898, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1314, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1087, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-f2de0*******************************************************73a5. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-04-13 16:44:45,459 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 900, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 232, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 221, in telegram_api
+    response.raise_for_status()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 409 Client Error: Conflict for url: https://api.telegram.org/bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates
+2026-04-13 16:45:07,482 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 16:53:05,090 INFO Received 1 Telegram update(s).
+2026-04-13 16:53:05,091 INFO Received message chat=5035609773 text=help
+2026-04-13 16:53:18,210 INFO Received 1 Telegram update(s).
+2026-04-13 16:53:18,210 INFO Received message chat=5035609773 text=帮我打开b站网页
+2026-04-13 16:53:19,083 INFO HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-04-13 16:53:19,465 ERROR Invalid OpenAI API key.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 766, in handle_natural_language_request
+    action = plan_action(client, runtime_config, text)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 525, in plan_action
+    response = client.responses.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\resources\responses\responses.py", line 898, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1314, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1087, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-f2de0*******************************************************73a5. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-04-13 16:57:03,162 INFO Received 1 Telegram update(s).
+2026-04-13 16:57:03,162 INFO Received message chat=5035609773 text=帮我打开b站网页
+2026-04-13 16:57:03,767 INFO HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-04-13 16:57:04,149 ERROR Invalid OpenAI API key.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 766, in handle_natural_language_request
+    action = plan_action(client, runtime_config, text)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 525, in plan_action
+    response = client.responses.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\resources\responses\responses.py", line 898, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1314, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1087, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-f2de0*******************************************************73a5. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-04-13 16:58:38,409 INFO Received 1 Telegram update(s).
+2026-04-13 16:58:38,410 INFO Received message chat=5035609773 text=帮我打开b站网页
+2026-04-13 16:58:38,891 INFO HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-04-13 16:58:39,278 ERROR Invalid OpenAI API key.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 766, in handle_natural_language_request
+    action = plan_action(client, runtime_config, text)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 525, in plan_action
+    response = client.responses.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\resources\responses\responses.py", line 898, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1314, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\openai\_base_client.py", line 1087, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-f2de0*******************************************************73a5. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-04-13 17:10:10,460 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 17:12:29,753 INFO Received 1 Telegram update(s).
+2026-04-13 17:12:29,754 INFO Received message chat=5035609773 text=打开b站网页
+2026-04-13 17:12:34,864 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:12:48,221 INFO Received 1 Telegram update(s).
+2026-04-13 17:12:48,222 INFO Received message chat=5035609773 text=/confirm
+2026-04-13 17:12:48,643 INFO Executing action 93d93045
+2026-04-13 17:12:51,771 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:13:24,817 INFO Received 1 Telegram update(s).
+2026-04-13 17:13:24,818 INFO Received message chat=5035609773 text=帮我discord回复Yuki消息，“测试”
+2026-04-13 17:13:30,467 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:15:15,601 INFO Received 1 Telegram update(s).
+2026-04-13 17:15:15,602 INFO Received message chat=5035609773 text=把电脑桌面上有个简历文件夹，把里面有什么文件名字发给我
+2026-04-13 17:15:21,847 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:15:39,091 INFO Received 1 Telegram update(s).
+2026-04-13 17:15:39,093 INFO Received message chat=5035609773 text=/confirm
+2026-04-13 17:15:39,478 INFO Executing action 6351d8ca
+2026-04-13 17:15:47,247 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:20:04,008 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 17:21:29,223 INFO Received 1 Telegram update(s).
+2026-04-13 17:21:29,224 INFO Received message chat=5035609773 text=/help
+2026-04-13 17:21:40,870 INFO Received 1 Telegram update(s).
+2026-04-13 17:21:40,871 INFO Received message chat=5035609773 text=auto
+2026-04-13 17:21:55,100 INFO Received 1 Telegram update(s).
+2026-04-13 17:21:55,101 INFO Received message chat=5035609773 text=auto on
+2026-04-13 17:22:39,621 INFO Received 1 Telegram update(s).
+2026-04-13 17:22:39,622 INFO Received message chat=5035609773 text=帮我截一张简历文件夹的图
+2026-04-13 17:22:48,487 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:22:49,307 INFO Executing action 434f0695
+2026-04-13 17:23:12,223 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:23:33,821 INFO Received 1 Telegram update(s).
+2026-04-13 17:23:33,822 INFO Received message chat=5035609773 text=是c盘桌面
+2026-04-13 17:23:38,606 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:24:10,497 INFO Received 1 Telegram update(s).
+2026-04-13 17:24:10,498 INFO Received message chat=5035609773 text=c盘桌面截个简历图片发我
+2026-04-13 17:24:19,440 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:25:32,801 INFO Received 1 Telegram update(s).
+2026-04-13 17:25:32,802 INFO Received message chat=5035609773 text=把c盘简历里面叫“中英文简历.pdf”发给我
+2026-04-13 17:25:37,806 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:27:29,446 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 17:28:13,343 INFO Received 1 Telegram update(s).
+2026-04-13 17:28:13,344 INFO Received message chat=5035609773 text=把c盘简历里面叫“中英文简历.pdf”发给我
+2026-04-13 17:28:21,483 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:28:35,663 INFO Received 1 Telegram update(s).
+2026-04-13 17:28:35,664 INFO Received message chat=5035609773 text=/confirm
+2026-04-13 17:28:56,122 INFO Received 1 Telegram update(s).
+2026-04-13 17:28:56,123 INFO Received message chat=5035609773 text=/confirm 161c8680
+2026-04-13 17:28:56,517 INFO Executing action 161c8680
+2026-04-13 17:29:24,137 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 17:30:40,156 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 17:33:50,851 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 17:44:04,113 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 17:45:00,995 INFO Received 1 Telegram update(s).
+2026-04-13 17:45:00,998 INFO Received message chat=5035609773 text=/help
+2026-04-13 17:51:44,751 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 17:59:09,349 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x2b147531a60>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2b147531a60>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 1851, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 292, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 276, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2b147531a60>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-13 17:59:35,360 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x2b147533500>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2b147533500>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 1851, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 292, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 276, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2b147533500>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-13 18:20:39,316 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 18:20:39,581 INFO Received 1 Telegram update(s).
+2026-04-13 18:20:39,582 INFO Received message chat=5035609773 text=delete
+2026-04-13 18:21:07,169 INFO Cleared transcript and pending actions. Deleted 58 tracked messages.
+2026-04-13 18:21:20,451 INFO Received 1 Telegram update(s).
+2026-04-13 18:21:20,453 INFO Received message chat=5035609773 text=help
+2026-04-13 18:21:27,592 INFO Received 1 Telegram update(s).
+2026-04-13 18:21:27,593 INFO Received message chat=5035609773 text=menu
+2026-04-13 18:21:37,069 INFO Received 1 Telegram update(s).
+2026-04-13 18:21:47,900 INFO Received 1 Telegram update(s).
+2026-04-13 18:22:14,784 INFO Received 1 Telegram update(s).
+2026-04-13 18:22:14,785 INFO Received message chat=5035609773 text=ps
+2026-04-13 18:22:36,118 INFO Received 1 Telegram update(s).
+2026-04-13 18:22:58,568 INFO Received 1 Telegram update(s).
+2026-04-13 18:23:11,745 INFO Received 1 Telegram update(s).
+2026-04-13 18:23:11,747 INFO Received message chat=5035609773 text=screenshot
+2026-04-13 18:30:22,775 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 18:31:06,096 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 18:31:59,436 INFO Received 1 Telegram update(s).
+2026-04-13 18:31:59,437 INFO Received message chat=5035609773 text=/help
+2026-04-13 18:32:01,307 INFO Received 1 Telegram update(s).
+2026-04-13 18:32:09,151 INFO Received 1 Telegram update(s).
+2026-04-13 18:36:46,666 INFO Received 1 Telegram update(s).
+2026-04-13 18:37:22,979 INFO Received 1 Telegram update(s).
+2026-04-13 18:37:22,980 INFO Received message chat=5035609773 text=帮我打开qq音乐
+2026-04-13 18:37:31,675 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 18:37:52,419 INFO Received 1 Telegram update(s).
+2026-04-13 18:37:52,419 INFO Received message chat=5035609773 text=/confirm d48ab868
+2026-04-13 18:37:52,800 INFO Executing action d48ab868
+2026-04-13 18:37:57,789 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-13 18:38:13,376 INFO Received 1 Telegram update(s).
+2026-04-13 18:38:13,377 INFO Received message chat=5035609773 text=open qq音乐
+2026-04-13 18:38:13,379 ERROR Bot error.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2076, in main
+    handle_update(project_root, config, runtime_config, client, update)
+  File "D:\New project\telegram_pager_bot.py", line 2050, in handle_update
+    handle_message(project_root, config, runtime_config, client, message)
+  File "D:\New project\telegram_pager_bot.py", line 1921, in handle_message
+    handle_open(project_root, config, runtime_config, chat_id, open_target)
+  File "D:\New project\telegram_pager_bot.py", line 1592, in handle_open
+    run_direct_commands(project_root, config, runtime_config, chat_id, title, commands)
+  File "D:\New project\telegram_pager_bot.py", line 930, in run_direct_commands
+    result = run_powershell(command)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 1446, in run_powershell
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NotADirectoryError: [WinError 267] 目录名称无效。
+2026-04-13 18:38:33,551 INFO Received 1 Telegram update(s).
+2026-04-13 18:38:33,551 INFO Received message chat=5035609773 text=help
+2026-04-13 18:38:45,506 INFO Received 1 Telegram update(s).
+2026-04-13 18:42:33,704 INFO Received 1 Telegram update(s).
+2026-04-13 19:09:43,607 INFO Received 1 Telegram update(s).
+2026-04-13 20:51:11,055 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-13 20:51:48,857 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-14 00:41:07,761 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-14 00:41:08,020 INFO Received 3 Telegram update(s).
+2026-04-14 00:41:08,021 INFO Received message chat=5035609773 text=help
+2026-04-14 00:41:08,412 INFO Received message chat=5035609773 text=menu
+2026-04-14 00:41:08,828 INFO Received message chat=5035609773 text=help
+2026-04-14 00:41:15,919 INFO Received 1 Telegram update(s).
+2026-04-14 00:41:19,214 INFO Received 1 Telegram update(s).
+2026-04-14 00:41:45,016 INFO Received 1 Telegram update(s).
+2026-04-14 00:41:45,017 INFO Received message chat=5035609773 text=打开qq音乐
+2026-04-14 00:41:52,562 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-14 00:41:53,390 INFO Executing action c517fd16
+2026-04-14 00:41:57,173 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-14 00:42:32,565 INFO Received 1 Telegram update(s).
+2026-04-14 00:42:32,566 INFO Received message chat=5035609773 text=c盘桌面不就有个qq音乐么
+2026-04-14 00:42:41,598 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-14 00:42:42,381 INFO Executing action bac0e63d
+2026-04-14 00:42:45,324 INFO HTTP Request: POST https://1024token.one/responses "HTTP/1.1 200 OK"
+2026-04-14 11:03:22,626 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-14 12:23:30,366 INFO Received 1 Telegram update(s).
+2026-04-14 12:23:30,368 INFO Received message chat=5035609773 text=help
+2026-04-14 12:23:36,194 INFO Received 1 Telegram update(s).
+2026-04-14 12:23:36,195 INFO Received message chat=5035609773 text=job
+2026-04-14 12:23:59,112 INFO Sent LinkedIn jobs to chat=5035609773 count=45
+2026-04-14 12:47:41,063 INFO Received 1 Telegram update(s).
+2026-04-14 12:47:41,463 INFO Updated jobs page to state=20260414_122357 page=1 chat=5035609773 message=165
+2026-04-14 13:08:36,961 INFO Received 1 Telegram update(s).
+2026-04-14 13:08:37,340 INFO Updated jobs page to state=20260414_122357 page=2 chat=5035609773 message=165
+2026-04-14 13:10:53,843 INFO Received 1 Telegram update(s).
+2026-04-14 13:10:54,217 INFO Updated jobs page to state=20260414_122357 page=3 chat=5035609773 message=165
+2026-04-14 13:16:14,144 INFO Received 1 Telegram update(s).
+2026-04-14 13:16:14,549 INFO Updated jobs page to state=20260414_122357 page=4 chat=5035609773 message=165
+2026-04-14 13:53:30,366 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-14 21:10:59,174 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 284, in telegram_api
+    response.raise_for_status()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: https://api.telegram.org/bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates
+2026-04-14 21:11:04,438 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 284, in telegram_api
+    response.raise_for_status()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: https://api.telegram.org/bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates
+2026-04-14 21:11:49,602 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+2026-04-14 22:29:13,369 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-15 03:19:35,019 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x14cece28380>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x14cece28380>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x14cece28380>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-15 12:00:52,985 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-16 05:21:58,991 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-16 13:02:32,806 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-17 10:55:28,461 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-17 21:59:34,247 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x243f5abba70>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x243f5abba70>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x243f5abba70>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-18 12:04:06,894 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-18 13:11:32,743 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e3112b0>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e3112b0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e3112b0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-18 13:11:58,752 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e313050>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e313050>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e313050>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-18 13:12:55,018 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e313320>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e313320>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x2ab3e313320>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-19 12:27:56,346 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-20 00:21:02,255 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 682, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-04-20 12:23:40,431 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-20 16:39:15,169 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x219d10372c0>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x219d10372c0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x219d10372c0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-20 21:10:52,884 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 284, in telegram_api
+    response.raise_for_status()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: https://api.telegram.org/bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates
+2026-04-20 21:11:38,072 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+2026-04-21 11:12:42,293 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-21 12:52:06,049 INFO Received 1 Telegram update(s).
+2026-04-21 12:52:06,050 INFO Received message chat=5035609773 text=job
+2026-04-21 12:52:30,367 INFO Sent LinkedIn jobs to chat=5035609773 count=53
+2026-04-21 13:13:23,365 INFO Received 1 Telegram update(s).
+2026-04-21 13:13:23,767 INFO Updated jobs page to state=20260421_125227 page=1 chat=5035609773 message=170
+2026-04-21 19:25:39,285 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-22 01:59:02,380 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x25613cae3f0>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x25613cae3f0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x25613cae3f0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-22 01:59:28,403 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x25613d16a50>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x25613d16a50>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x25613d16a50>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-22 12:37:54,362 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-22 18:29:35,668 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+2026-04-22 18:30:01,686 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x28404d97560>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x28404d97560>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x28404d97560>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-23 11:21:22,941 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-23 21:41:16,088 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-24 02:28:42,649 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-24 12:08:35,306 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-25 13:18:24,035 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-25 15:00:37,097 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x24dd87dc710>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x24dd87dc710>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x24dd87dc710>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-25 15:01:03,111 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x24dd8817260>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x24dd8817260>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x24dd8817260>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-26 12:13:01,566 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-26 21:10:53,647 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 284, in telegram_api
+    response.raise_for_status()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: https://api.telegram.org/bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates
+2026-04-26 21:10:58,900 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 284, in telegram_api
+    response.raise_for_status()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 502 Server Error: Bad Gateway for url: https://api.telegram.org/bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates
+2026-04-26 21:11:44,086 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=40)
+2026-04-27 12:01:14,558 INFO Telegram pager bot is running. Log file: D:\New project\logs\telegram_pager.log
+2026-04-27 15:18:51,397 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x21d98dd9f10>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x21d98dd9f10>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x21d98dd9f10>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+2026-04-27 15:19:17,411 ERROR Network error while polling Telegram.
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connection.py", line 213, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='api.telegram.org', port=443) at 0x21d98e6bce0>, 'Connection to api.telegram.org timed out. (connect timeout=40)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x21d98e6bce0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New project\telegram_pager_bot.py", line 2134, in main
+    updates = get_updates(config, offset)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 295, in get_updates
+    payload = telegram_api(config, "getUpdates", data=data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New project\telegram_pager_bot.py", line 279, in telegram_api
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jesse\AppData\Roaming\Python\Python312\site-packages\requests\adapters.py", line 688, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8724651060:AAEsdmBMXbGvSmAlyVzAtb1pT4yWekPWufg/getUpdates (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x21d98e6bce0>, 'Connection to api.telegram.org timed out. (connect timeout=40)'))

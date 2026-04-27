@@ -1,0 +1,458 @@
+{
+  "target_date": "2026-04-14",
+  "location": "United States",
+  "csv_file": "linkedin_jobs_2026-04-14_20260414_122357.csv",
+  "page_size": 8,
+  "jobs": [
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist (Remote)",
+      "company": "Joveo Ai",
+      "location": "United States",
+      "listed_text": "7 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-remote-at-joveo-ai-4401705845?position=3&pageNum=0&refId=%2BGYARXju8U5FjfAShMHqcg%3D%3D&trackingId=KtZlfecIOXMNdJVVJ3Y%2FIA%3D%3D",
+      "job_id": "4401705845"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Proven Recruiting",
+      "location": "Austin, TX",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-proven-recruiting-4401779326?position=4&pageNum=0&refId=%2BGYARXju8U5FjfAShMHqcg%3D%3D&trackingId=M%2FmokK3XAcvcwkA2xm17sA%3D%3D",
+      "job_id": "4401779326"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist - AI/ML | Remote",
+      "company": "Crossing Hurdles",
+      "location": "United States",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-ai-ml-remote-at-crossing-hurdles-4400764167?position=5&pageNum=0&refId=%2BGYARXju8U5FjfAShMHqcg%3D%3D&trackingId=xvWT5M%2BiZNUmhX%2F4hFKcPw%3D%3D",
+      "job_id": "4400764167"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist - Supply Chain Optimization",
+      "company": "Ford Motor Company",
+      "location": "Dearborn, MI",
+      "listed_text": "14 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-supply-chain-optimization-at-ford-motor-company-4399586751?position=6&pageNum=0&refId=%2BGYARXju8U5FjfAShMHqcg%3D%3D&trackingId=553TwXwl5HhQwt5z1KXEwQ%3D%3D",
+      "job_id": "4399586751"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist Intern",
+      "company": "Intermedia Intelligent Communications",
+      "location": "California, United States",
+      "listed_text": "7 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-intern-at-intermedia-intelligent-communications-4378103311?position=10&pageNum=0&refId=%2BGYARXju8U5FjfAShMHqcg%3D%3D&trackingId=4ptI2jJpGwH1%2Ff%2FviWwIRQ%3D%3D",
+      "job_id": "4378103311"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Focus Financial Partners",
+      "location": "New York City Metropolitan Area",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-focus-financial-partners-4389238520?position=1&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=boRSQCBunSAlnAwkE%2B0HuA%3D%3D",
+      "job_id": "4389238520"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data scientist",
+      "company": "Merck",
+      "location": "Rahway, NJ",
+      "listed_text": "6 minutes ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-merck-4401791225?position=3&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=Pn%2FNcTKwsHcxhGhc%2BjJyLA%3D%3D",
+      "job_id": "4401791225"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "firstPRO 360",
+      "location": "Atlanta Metropolitan Area",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-firstpro-360-4390956381?position=4&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=0MXr3%2FJ4iSslAmlqWC%2FsQQ%3D%3D",
+      "job_id": "4390956381"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Senior Data Scientist",
+      "company": "The ReWork Group",
+      "location": "New York City Metropolitan Area",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-the-rework-group-4401781025?position=5&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=%2FO0ztwwZe49WJAaLGZGd5A%3D%3D",
+      "job_id": "4401781025"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Netrolynx AI",
+      "location": "United States",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-netrolynx-ai-4401752313?position=6&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=RmI2vZJr%2FIlSdLUEIe6BVQ%3D%3D",
+      "job_id": "4401752313"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "PayPal",
+      "location": "Chicago, IL",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-paypal-4401774566?position=7&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=LE9HzTS77Pfaz9Al4IbBhg%3D%3D",
+      "job_id": "4401774566"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Eli Lilly and Company",
+      "location": "Indianapolis, IN",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-eli-lilly-and-company-4388527965?position=8&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=MCZ5B0Ute9MOXPH06NZLsA%3D%3D",
+      "job_id": "4388527965"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "R.D.A.",
+      "location": "Hartford, CT",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-r-d-a-4400773018?position=10&pageNum=2&refId=pMsyr%2BK%2BJxVsg%2B%2F9bKRGaA%3D%3D&trackingId=fOUcFON7WNwGG9lFAGNp1A%3D%3D",
+      "job_id": "4400773018"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Precision Additive",
+      "location": "Noblesville, IN",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-precision-additive-4400768889?position=1&pageNum=5&refId=vuOMG1DFzhFPJJTQtF0R%2FQ%3D%3D&trackingId=OCDfboKxn1%2F907UvXNXxQw%3D%3D",
+      "job_id": "4400768889"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Senior Data Scientist, Consumer",
+      "company": "Reddit, Inc.",
+      "location": "United States",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-consumer-at-reddit-inc-4307901770?position=4&pageNum=5&refId=vuOMG1DFzhFPJJTQtF0R%2FQ%3D%3D&trackingId=ymOKcH78e7gM5YO5gVBlXg%3D%3D",
+      "job_id": "4307901770"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist/Artificial Intelligence (AI) Intern",
+      "company": "Geosyntec Consultants",
+      "location": "Kennesaw, GA",
+      "listed_text": "14 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-artificial-intelligence-ai-intern-at-geosyntec-consultants-4400038492?position=5&pageNum=5&refId=vuOMG1DFzhFPJJTQtF0R%2FQ%3D%3D&trackingId=80cVLMNBq7iWcFhmDuJ%2B0A%3D%3D",
+      "job_id": "4400038492"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "AI/Data Scientist",
+      "company": "Stash Talent Services",
+      "location": "Charlotte Metro",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/ai-data-scientist-at-stash-talent-services-4401780109?position=10&pageNum=5&refId=vuOMG1DFzhFPJJTQtF0R%2FQ%3D%3D&trackingId=Xjsf1kXcVrGSylT2iSu1VA%3D%3D",
+      "job_id": "4401780109"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Senior Data Scientist",
+      "company": "Xceedance",
+      "location": "United States",
+      "listed_text": "7 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-xceedance-4401705746?position=3&pageNum=7&refId=88o05dw3orKwKGFRROzUlw%3D%3D&trackingId=7VZ6D6uWUe6CS1rbsrLqTw%3D%3D",
+      "job_id": "4401705746"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Senior Data Scientist",
+      "company": "TeleSolv Consulting",
+      "location": "Washington, DC",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-telesolv-consulting-4377787597?position=4&pageNum=7&refId=88o05dw3orKwKGFRROzUlw%3D%3D&trackingId=NvNPrI4iz02AWMOLaMs9Dw%3D%3D",
+      "job_id": "4377787597"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Lead Data Scientist",
+      "company": "Fusemachines",
+      "location": "New York, NY",
+      "listed_text": "14 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/lead-data-scientist-at-fusemachines-4401566145?position=5&pageNum=7&refId=88o05dw3orKwKGFRROzUlw%3D%3D&trackingId=J4SsZ7jxTtZXqbyVHveLkQ%3D%3D",
+      "job_id": "4401566145"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist: III (Senior)",
+      "company": "Robert Half",
+      "location": "Columbus, OH",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-iii-senior-at-robert-half-4401748848?position=1&pageNum=10&refId=pYFwsN3%2B5EwdGG2D1MXViA%3D%3D&trackingId=hSk7cyX9%2Fws1xJN74CI0%2Fw%3D%3D",
+      "job_id": "4401748848"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Senior Data Scientist, Research, Search Health",
+      "company": "Google",
+      "location": "New York, NY",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-research-search-health-at-google-4388993590?position=4&pageNum=10&refId=pYFwsN3%2B5EwdGG2D1MXViA%3D%3D&trackingId=hPfPE36TqL2%2FOYSnHul9nA%3D%3D",
+      "job_id": "4388993590"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Sr. Data Scientist - AI/ML",
+      "company": "Procter & Gamble",
+      "location": "Cincinnati, OH",
+      "listed_text": "13 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/sr-data-scientist-ai-ml-at-procter-gamble-4399595043?position=5&pageNum=10&refId=pYFwsN3%2B5EwdGG2D1MXViA%3D%3D&trackingId=d6QkvnknROpEnEZXcLCPOw%3D%3D",
+      "job_id": "4399595043"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Junior Data Scientist - Intern",
+      "company": "ECS",
+      "location": "Fairfax, VA",
+      "listed_text": "15 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/junior-data-scientist-intern-at-ecs-4401549471?position=7&pageNum=10&refId=pYFwsN3%2B5EwdGG2D1MXViA%3D%3D&trackingId=c9Ewrapb%2B2Zijb%2FtzOP0aQ%3D%3D",
+      "job_id": "4401549471"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Senior/Lead Data Scientist- Pricing Optimization",
+      "company": "Tiger Analytics",
+      "location": "Chicago, IL",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/senior-lead-data-scientist-pricing-optimization-at-tiger-analytics-4401726903?position=10&pageNum=10&refId=pYFwsN3%2B5EwdGG2D1MXViA%3D%3D&trackingId=lv8D4gpKzMA%2FGRYXZgIvSg%3D%3D",
+      "job_id": "4401726903"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Veriforce",
+      "location": "Houston, TX",
+      "listed_text": "11 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-veriforce-4400078767?position=3&pageNum=0&refId=SlLMPpNyadeeTwoCIhq%2BoQ%3D%3D&trackingId=QuvioYpJZ1dJPZrVjXckjw%3D%3D",
+      "job_id": "4400078767"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst - Part-Time",
+      "company": "Bridge Partners",
+      "location": "United States",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-part-time-at-bridge-partners-4400748468?position=5&pageNum=0&refId=SlLMPpNyadeeTwoCIhq%2BoQ%3D%3D&trackingId=%2Fu2Slyta4EkPUC9TqrD4pQ%3D%3D",
+      "job_id": "4400748468"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Veriforce",
+      "location": "Boston, KY",
+      "listed_text": "11 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-veriforce-4400091707?position=6&pageNum=0&refId=SlLMPpNyadeeTwoCIhq%2BoQ%3D%3D&trackingId=mLqBsbk617oV%2Frhhlh13KQ%3D%3D",
+      "job_id": "4400091707"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst (PowerBI And DAX)",
+      "company": "TEKsystems",
+      "location": "Schaumburg, IL",
+      "listed_text": "10 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-powerbi-and-dax-at-teksystems-4401593396?position=7&pageNum=0&refId=SlLMPpNyadeeTwoCIhq%2BoQ%3D%3D&trackingId=HPupjl6r4UFBfsQZibFP8Q%3D%3D",
+      "job_id": "4401593396"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst (Remote)",
+      "company": "Joveo Ai",
+      "location": "United States",
+      "listed_text": "7 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-remote-at-joveo-ai-4401719292?position=8&pageNum=0&refId=SlLMPpNyadeeTwoCIhq%2BoQ%3D%3D&trackingId=aWOBVJ3qPujSc%2FZt0qORUg%3D%3D",
+      "job_id": "4401719292"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Zipline",
+      "location": "South San Francisco, CA",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-zipline-4389276672?position=9&pageNum=0&refId=SlLMPpNyadeeTwoCIhq%2BoQ%3D%3D&trackingId=zxrtmuZMdBNsFPGOwPd1PQ%3D%3D",
+      "job_id": "4389276672"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Insight Global",
+      "location": "New York, NY",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-insight-global-4400723900?position=3&pageNum=2&refId=qW0nM5bYiG%2BPophqareaHw%3D%3D&trackingId=Bwf3MBTLSz6v%2Bx95bT1Q0g%3D%3D",
+      "job_id": "4400723900"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst Intern",
+      "company": "Old World Industries",
+      "location": "Northbrook, IL",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-intern-at-old-world-industries-4389276881?position=5&pageNum=2&refId=qW0nM5bYiG%2BPophqareaHw%3D%3D&trackingId=B31F3Te4pY6Qz7BIdT4iIA%3D%3D",
+      "job_id": "4389276881"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "ACL Digital",
+      "location": "Atlanta, GA",
+      "listed_text": "42 minutes ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-acl-digital-4400790193?position=8&pageNum=2&refId=qW0nM5bYiG%2BPophqareaHw%3D%3D&trackingId=rCAB5mwBZ5pBHrA1GsXqfw%3D%3D",
+      "job_id": "4400790193"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "ATC",
+      "location": "California, United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-atc-4400758679?position=9&pageNum=2&refId=qW0nM5bYiG%2BPophqareaHw%3D%3D&trackingId=x4Id3sRkokr%2FoIRSUIHr1w%3D%3D",
+      "job_id": "4400758679"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst - People",
+      "company": "EquipmentShare",
+      "location": "Columbia, MO",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-people-at-equipmentshare-4389245963?position=1&pageNum=5&refId=PPT7OoezCn%2BAVJG5zoyKpA%3D%3D&trackingId=M8TyIuuHLMl0rB9Gnx5r%2BQ%3D%3D",
+      "job_id": "4389245963"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst, Intern",
+      "company": "Booz Allen Hamilton",
+      "location": "Lexington, MA",
+      "listed_text": "7 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-intern-at-booz-allen-hamilton-4389243060?position=4&pageNum=5&refId=PPT7OoezCn%2BAVJG5zoyKpA%3D%3D&trackingId=H1r0aufTBJpflHd9iqRKuA%3D%3D",
+      "job_id": "4389243060"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Jobot",
+      "location": "Ontario, CA",
+      "listed_text": "15 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-jobot-4399576770?position=7&pageNum=5&refId=PPT7OoezCn%2BAVJG5zoyKpA%3D%3D&trackingId=cbIt%2Fwmg2%2FH%2FSl1wQQI7hA%3D%3D",
+      "job_id": "4399576770"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst, New Grad",
+      "company": "Jobright.ai",
+      "location": "United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-new-grad-at-jobright-ai-4400767398?position=8&pageNum=5&refId=PPT7OoezCn%2BAVJG5zoyKpA%3D%3D&trackingId=V4xcjqMmOu4XYPhpt2%2Bxlg%3D%3D",
+      "job_id": "4400767398"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst | Max $80/hr Rate",
+      "company": "Mercor",
+      "location": "United States",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-max-%2480-hr-rate-at-mercor-4389446543?position=1&pageNum=7&refId=4uI17lNj%2Byn81hg99yg13Q%3D%3D&trackingId=wreVKfdETJ%2BN1fHTiATGow%3D%3D",
+      "job_id": "4389446543"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst 2",
+      "company": "Experis",
+      "location": "Redmond, WA",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-2-at-experis-4400754932?position=4&pageNum=7&refId=4uI17lNj%2Byn81hg99yg13Q%3D%3D&trackingId=JEHl6oFcb9SSGeJK7qI%2Ftg%3D%3D",
+      "job_id": "4400754932"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Junior Data Analyst",
+      "company": "E-Cell, CIPET: IPT - Ahmedabad",
+      "location": "California, United States",
+      "listed_text": "21 minutes ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/junior-data-analyst-at-e-cell-cipet-ipt-ahmedabad-4400781452?position=8&pageNum=7&refId=4uI17lNj%2Byn81hg99yg13Q%3D%3D&trackingId=VowFn%2BYs5hlX1N59JV%2BC0Q%3D%3D",
+      "job_id": "4400781452"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Online Data Analyst - Remote Work in the US",
+      "company": "TELUS Digital Philippines",
+      "location": "Texas, United States",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/online-data-analyst-remote-work-in-the-us-at-telus-digital-philippines-4386907813?position=2&pageNum=10&refId=LZH9hVgvMT%2Bg2md2SrBAWw%3D%3D&trackingId=EpHrBWvqtS%2FSuc0xMilrww%3D%3D",
+      "job_id": "4386907813"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "RemoteHunter",
+      "location": "United States",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-remotehunter-4400708742?position=8&pageNum=10&refId=LZH9hVgvMT%2Bg2md2SrBAWw%3D%3D&trackingId=jVJs3PVHD6zTSFIIRevT9A%3D%3D",
+      "job_id": "4400708742"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Inizio Engage",
+      "location": "Cedar Knolls, NJ",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-14",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-inizio-engage-4378101456?position=9&pageNum=10&refId=LZH9hVgvMT%2Bg2md2SrBAWw%3D%3D&trackingId=2s00JrbE1iglACo8sQ4WPA%3D%3D",
+      "job_id": "4378101456"
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "target_date": "2026-04-21",
+  "location": "United States",
+  "csv_file": "linkedin_jobs_2026-04-21_20260421_125227.csv",
+  "page_size": 8,
+  "jobs": [
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Opendoor",
+      "location": "Seattle, WA",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-opendoor-4319965227?position=3&pageNum=0&refId=cwiH9acallwRp%2B1bP%2BsxyQ%3D%3D&trackingId=ySHI8bsXclQ6vRmM5JKebg%3D%3D",
+      "job_id": "4319965227"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist (Stata) | Remote",
+      "company": "Crossing Hurdles",
+      "location": "United States",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-stata-remote-at-crossing-hurdles-4403951468?position=4&pageNum=0&refId=cwiH9acallwRp%2B1bP%2BsxyQ%3D%3D&trackingId=lGIKS9x4Rmr%2FGWhFa9yrZA%3D%3D",
+      "job_id": "4403951468"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist - Financial Modeling",
+      "company": "Sandisk",
+      "location": "Milpitas, CA",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-financial-modeling-at-sandisk-4383432856?position=6&pageNum=0&refId=cwiH9acallwRp%2B1bP%2BsxyQ%3D%3D&trackingId=62lvBsaYrCURnSV5zfHjbw%3D%3D",
+      "job_id": "4383432856"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist (Remote)",
+      "company": "Joveo AI",
+      "location": "United States",
+      "listed_text": "8 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-remote-at-joveo-ai-4404552367?position=7&pageNum=0&refId=cwiH9acallwRp%2B1bP%2BsxyQ%3D%3D&trackingId=wbzN0KIuvSEfOHtWEnvgoQ%3D%3D",
+      "job_id": "4404552367"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "The Hershey Company",
+      "location": "Hershey, PA",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-the-hershey-company-4391898931?position=8&pageNum=0&refId=cwiH9acallwRp%2B1bP%2BsxyQ%3D%3D&trackingId=SJT6ItxoeC8SWGHMTxkDPg%3D%3D",
+      "job_id": "4391898931"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist, Research, Operations and Infrastructure Data Science",
+      "company": "Google",
+      "location": "Sunnyvale, CA",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-research-operations-and-infrastructure-data-science-at-google-4403949833?position=10&pageNum=0&refId=cwiH9acallwRp%2B1bP%2BsxyQ%3D%3D&trackingId=Av0fH1Kmg9Cn%2BTNVCev2gg%3D%3D",
+      "job_id": "4403949833"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Imagine Pediatrics",
+      "location": "United States",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-imagine-pediatrics-4385784955?position=3&pageNum=2&refId=s5F49D4QoP3g77YbxIKs8g%3D%3D&trackingId=3BCWe8KgQHHqgG5diaojqg%3D%3D",
+      "job_id": "4385784955"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist, Research, Operations and Infrastructure Data Science",
+      "company": "Google",
+      "location": "Austin, TX",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-research-operations-and-infrastructure-data-science-at-google-4403959611?position=8&pageNum=2&refId=s5F49D4QoP3g77YbxIKs8g%3D%3D&trackingId=AFc%2F%2BeEnVzZBUNyS3HwtMQ%3D%3D",
+      "job_id": "4403959611"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "GSOBA",
+      "location": "Los Angeles, CA",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-gsoba-4392149445?position=10&pageNum=2&refId=s5F49D4QoP3g77YbxIKs8g%3D%3D&trackingId=i0s49uuSQe7x19B308x0Xg%3D%3D",
+      "job_id": "4392149445"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "AI Data Scientist (Quant Fund)",
+      "company": "Stabile Search",
+      "location": "New York City Metropolitan Area",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/ai-data-scientist-quant-fund-at-stabile-search-4403975495?position=3&pageNum=5&refId=8Qw9qCQ7p4A7sjIZbm9xCw%3D%3D&trackingId=UmoXEUmALFoYI03vqIZHQg%3D%3D",
+      "job_id": "4403975495"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist - Level 3",
+      "company": "Applied Network Solutions, Inc.",
+      "location": "Frederick Junction, MD",
+      "listed_text": "9 minutes ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-level-3-at-applied-network-solutions-inc-4401952804?position=6&pageNum=5&refId=8Qw9qCQ7p4A7sjIZbm9xCw%3D%3D&trackingId=oT%2BlSMp25yERON8AR4dSbg%3D%3D",
+      "job_id": "4401952804"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist, Early Career",
+      "company": "Jobright.ai",
+      "location": "United States",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-early-career-at-jobright-ai-4403967960?position=8&pageNum=5&refId=8Qw9qCQ7p4A7sjIZbm9xCw%3D%3D&trackingId=LiiEyG6qjDnnAkUxw0WL%2FQ%3D%3D",
+      "job_id": "4403967960"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist, Research, Operations and Infrastructure Data Science",
+      "company": "Google",
+      "location": "Thornton, CO",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-research-operations-and-infrastructure-data-science-at-google-4403960565?position=10&pageNum=5&refId=8Qw9qCQ7p4A7sjIZbm9xCw%3D%3D&trackingId=hU3gPlwwkYosqjHcnX4Trw%3D%3D",
+      "job_id": "4403960565"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist (Remote)",
+      "company": "Jobs Ai",
+      "location": "United States",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-remote-at-jobs-ai-4404561974?position=2&pageNum=7&refId=o1CBoUklgwSsKye1%2BUqUbQ%3D%3D&trackingId=6YHwelc4gXwTZGN6q9PaLw%3D%3D",
+      "job_id": "4404561974"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Research Data Scientist",
+      "company": "Seattle Children's",
+      "location": "Seattle, WA",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/research-data-scientist-at-seattle-children-s-4404564617?position=4&pageNum=7&refId=o1CBoUklgwSsKye1%2BUqUbQ%3D%3D&trackingId=Q3fY72orTXF2fUHxkyrliw%3D%3D",
+      "job_id": "4404564617"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist II",
+      "company": "Garner Health",
+      "location": "New York, NY",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-ii-at-garner-health-4302483637?position=8&pageNum=7&refId=o1CBoUklgwSsKye1%2BUqUbQ%3D%3D&trackingId=5vwIuuyOJ4W1%2FEA49VDXyg%3D%3D",
+      "job_id": "4302483637"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Senior Data Scientist - Optimization, Central Market Management & AI",
+      "company": "Lyft",
+      "location": "San Francisco County, CA",
+      "listed_text": "45 minutes ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-optimization-central-market-management-ai-at-lyft-4393236322?position=9&pageNum=7&refId=o1CBoUklgwSsKye1%2BUqUbQ%3D%3D&trackingId=O9ybAIfqfIdA18wiJEH73Q%3D%3D",
+      "job_id": "4393236322"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "AstraZeneca",
+      "location": "Wilmington, DE",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-astrazeneca-4403962733?position=1&pageNum=10&refId=StiWfNC5cfuegFe8NjGung%3D%3D&trackingId=MnO23lj1XnHPM2fYAidrEQ%3D%3D",
+      "job_id": "4403962733"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist Senior Consultant",
+      "company": "Jobgether",
+      "location": "United States",
+      "listed_text": "7 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-senior-consultant-at-jobgether-4403924882?position=2&pageNum=10&refId=StiWfNC5cfuegFe8NjGung%3D%3D&trackingId=4KpUVnnQkfNx5rQ3D%2BJ2Rw%3D%3D",
+      "job_id": "4403924882"
+    },
+    {
+      "keyword": "Data Scientist",
+      "title": "Data Scientist",
+      "company": "Howmet Aerospace",
+      "location": "Wichita Falls, TX",
+      "listed_text": "15 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-at-howmet-aerospace-4401688572?position=4&pageNum=10&refId=StiWfNC5cfuegFe8NjGung%3D%3D&trackingId=WSAp0DIgc%2BKiPFB5KM6u2Q%3D%3D",
+      "job_id": "4401688572"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst I",
+      "company": "Acorns",
+      "location": "United States",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-i-at-acorns-4358261093?position=1&pageNum=0&refId=Dq2%2FMapq5eIC%2FPpS6z95dA%3D%3D&trackingId=ALAE5hTG81L%2Ft6dOfYAyAA%3D%3D",
+      "job_id": "4358261093"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst (Stata) | Remote",
+      "company": "Crossing Hurdles",
+      "location": "United States",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-stata-remote-at-crossing-hurdles-4403956372?position=2&pageNum=0&refId=Dq2%2FMapq5eIC%2FPpS6z95dA%3D%3D&trackingId=cA2PTZ2tVN3eDtcP0tiFLA%3D%3D",
+      "job_id": "4403956372"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Senior, Data Analyst",
+      "company": "Walmart",
+      "location": "Bentonville, AR",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-analyst-at-walmart-4392257932?position=4&pageNum=0&refId=Dq2%2FMapq5eIC%2FPpS6z95dA%3D%3D&trackingId=3oSYsQh1PlRq1bo0IifWTg%3D%3D",
+      "job_id": "4392257932"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Coframe",
+      "location": "San Francisco, CA",
+      "listed_text": "14 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-coframe-4403900215?position=5&pageNum=0&refId=Dq2%2FMapq5eIC%2FPpS6z95dA%3D%3D&trackingId=cvnqL5UsBy2jiEsLVeTLBQ%3D%3D",
+      "job_id": "4403900215"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst (Remote)",
+      "company": "Joveo AI",
+      "location": "United States",
+      "listed_text": "9 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-remote-at-joveo-ai-4404553059?position=6&pageNum=0&refId=Dq2%2FMapq5eIC%2FPpS6z95dA%3D%3D&trackingId=PPMbxukUgRunZk3dH1EL8A%3D%3D",
+      "job_id": "4404553059"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "GSOBA",
+      "location": "Dallas, TX",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-gsoba-4392158214?position=8&pageNum=0&refId=Dq2%2FMapq5eIC%2FPpS6z95dA%3D%3D&trackingId=jh8vnlnL0uf%2FNcUWQT1Zew%3D%3D",
+      "job_id": "4392158214"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst Intern",
+      "company": "Stealth Startup",
+      "location": "United States",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-intern-at-stealth-startup-4401959318?position=2&pageNum=2&refId=PGT7wTQbCCVLoUeU3z22sg%3D%3D&trackingId=jn1d5ogoCGU34aJbHcpeDA%3D%3D",
+      "job_id": "4401959318"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst - Sr",
+      "company": "EPITEC",
+      "location": "McLean, VA",
+      "listed_text": "33 minutes ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-sr-at-epitec-4404831080?position=4&pageNum=2&refId=PGT7wTQbCCVLoUeU3z22sg%3D%3D&trackingId=N%2FypMjW1x6e4n53W3vfNlA%3D%3D",
+      "job_id": "4404831080"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "ASK Consulting",
+      "location": "Quincy, MA",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-ask-consulting-4401959301?position=5&pageNum=2&refId=PGT7wTQbCCVLoUeU3z22sg%3D%3D&trackingId=FCTHAaOyYh1R1tCgaZpKuA%3D%3D",
+      "job_id": "4401959301"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "GSOBA",
+      "location": "Portland, OR",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-gsoba-4392150358?position=6&pageNum=2&refId=PGT7wTQbCCVLoUeU3z22sg%3D%3D&trackingId=5o%2BpmlGx70hp8vLB8i7HlQ%3D%3D",
+      "job_id": "4392150358"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst, Level 1",
+      "company": "Sundayy",
+      "location": "United States",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-level-1-at-sundayy-4404581799?position=7&pageNum=2&refId=PGT7wTQbCCVLoUeU3z22sg%3D%3D&trackingId=JQMgZpU0oYwH34nhftPB%2Fg%3D%3D",
+      "job_id": "4404581799"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst III",
+      "company": "Trava Health",
+      "location": "United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-iii-at-trava-health-4403972397?position=8&pageNum=2&refId=PGT7wTQbCCVLoUeU3z22sg%3D%3D&trackingId=SwXrP5iG17UHRNpVVT4axA%3D%3D",
+      "job_id": "4403972397"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "GSOBA",
+      "location": "Phoenix, AZ",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-gsoba-4392166151?position=9&pageNum=2&refId=PGT7wTQbCCVLoUeU3z22sg%3D%3D&trackingId=rFPfmkH5JqVZND3PUW52BQ%3D%3D",
+      "job_id": "4392166151"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "TEKsystems",
+      "location": "Dearborn, MI",
+      "listed_text": "3 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-teksystems-4404582724?position=1&pageNum=5&refId=T3oJ3rfn9WrF%2FNTzGsRfgA%3D%3D&trackingId=2nqtM1j9%2BiGzjLJKazC%2FuA%3D%3D",
+      "job_id": "4404582724"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "GSOBA",
+      "location": "Dallas, TX",
+      "listed_text": "5 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-gsoba-4392150360?position=2&pageNum=5&refId=T3oJ3rfn9WrF%2FNTzGsRfgA%3D%3D&trackingId=%2Bl2Qf%2BSe9GItSzqaVpNShg%3D%3D",
+      "job_id": "4392150360"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "ATC",
+      "location": "Texas, United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-atc-4403960860?position=4&pageNum=5&refId=T3oJ3rfn9WrF%2FNTzGsRfgA%3D%3D&trackingId=AAVlZwdNHx6d6IhDJUKFyQ%3D%3D",
+      "job_id": "4403960860"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Lexicon, Inc.",
+      "location": "Little Rock, AR",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-lexicon-inc-4392940981?position=7&pageNum=5&refId=T3oJ3rfn9WrF%2FNTzGsRfgA%3D%3D&trackingId=cNS8xjfVQUWgRG5WygDqWQ%3D%3D",
+      "job_id": "4392940981"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "ATC",
+      "location": "Virginia, United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-atc-4403968729?position=8&pageNum=5&refId=T3oJ3rfn9WrF%2FNTzGsRfgA%3D%3D&trackingId=mcQRP%2BITiUVFnwwSs2dQPw%3D%3D",
+      "job_id": "4403968729"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "ATC",
+      "location": "Massachusetts, United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-atc-4403976045?position=9&pageNum=5&refId=T3oJ3rfn9WrF%2FNTzGsRfgA%3D%3D&trackingId=1Nx5i0ARwbYjrsumr4kvQA%3D%3D",
+      "job_id": "4403976045"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Customer Journey & AI Data Analyst",
+      "company": "bolt",
+      "location": "United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/customer-journey-ai-data-analyst-at-bolt-4404803295?position=10&pageNum=5&refId=T3oJ3rfn9WrF%2FNTzGsRfgA%3D%3D&trackingId=HTXpbeEhwYmthAyPLxpYKw%3D%3D",
+      "job_id": "4404803295"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Business Data Analyst with Power BI exp",
+      "company": "SPECTRAFORCE",
+      "location": "Fairfield, CA",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/business-data-analyst-with-power-bi-exp-at-spectraforce-4403569305?position=1&pageNum=7&refId=WaMl5SG8fncPNdLLwuZ6Fg%3D%3D&trackingId=nMt8RSUYeg5%2FUcuGIG69yQ%3D%3D",
+      "job_id": "4403569305"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Senior Data Analyst, Early Onboarding & Engagement",
+      "company": "SimplePractice",
+      "location": "United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/senior-data-analyst-early-onboarding-engagement-at-simplepractice-4392969940?position=3&pageNum=7&refId=WaMl5SG8fncPNdLLwuZ6Fg%3D%3D&trackingId=e5TeQ3%2BiCVreL82mHscIEg%3D%3D",
+      "job_id": "4392969940"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst, Analytics & Insights (Remote)",
+      "company": "Stryker",
+      "location": "Portage, MI",
+      "listed_text": "12 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-analytics-insights-remote-at-stryker-4403919174?position=4&pageNum=7&refId=WaMl5SG8fncPNdLLwuZ6Fg%3D%3D&trackingId=0NA4%2FTGEOgy6APuO8Ijc8w%3D%3D",
+      "job_id": "4403919174"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst, Analytics & Insights (Remote)",
+      "company": "Stryker",
+      "location": "United States",
+      "listed_text": "12 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-analytics-insights-remote-at-stryker-4403909330?position=6&pageNum=7&refId=WaMl5SG8fncPNdLLwuZ6Fg%3D%3D&trackingId=pZmKgAt1Z4QiSm10z4ZKMw%3D%3D",
+      "job_id": "4403909330"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Daxwell",
+      "location": "Houston, TX",
+      "listed_text": "16 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-daxwell-4404513552?position=7&pageNum=7&refId=WaMl5SG8fncPNdLLwuZ6Fg%3D%3D&trackingId=BlxUjoqLwvAB5kOvZw9f9w%3D%3D",
+      "job_id": "4404513552"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "New England Donor Services",
+      "location": "Waltham, MA",
+      "listed_text": "12 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-new-england-donor-services-4404508223?position=8&pageNum=7&refId=WaMl5SG8fncPNdLLwuZ6Fg%3D%3D&trackingId=sUOc7v0Q%2F%2Bh5ScMBaoBRPw%3D%3D",
+      "job_id": "4404508223"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "RemoteHunter",
+      "location": "United States",
+      "listed_text": "6 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-remotehunter-4403928843?position=9&pageNum=7&refId=WaMl5SG8fncPNdLLwuZ6Fg%3D%3D&trackingId=KfB1j5j5R6asWWVxfEOA5w%3D%3D",
+      "job_id": "4403928843"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "Data Ideology",
+      "location": "Pittsburgh, PA",
+      "listed_text": "16 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-data-ideology-4401962638?position=1&pageNum=10&refId=NuctxDh7DBGYqzbPUupf3g%3D%3D&trackingId=zXWUvG%2Bb90GvPZoj9N98pg%3D%3D",
+      "job_id": "4401962638"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Junior Data Analyst - W2 Contract",
+      "company": "Canarys",
+      "location": "Tampa, FL",
+      "listed_text": "10 minutes ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/junior-data-analyst-w2-contract-at-canarys-4403995404?position=2&pageNum=10&refId=NuctxDh7DBGYqzbPUupf3g%3D%3D&trackingId=JTE4A1MXnM63uSWRQ%2BpUgg%3D%3D",
+      "job_id": "4403995404"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Business Data Analyst",
+      "company": "Insight Global",
+      "location": "Raritan, NJ",
+      "listed_text": "4 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/business-data-analyst-at-insight-global-4403952343?position=3&pageNum=10&refId=NuctxDh7DBGYqzbPUupf3g%3D%3D&trackingId=vmqZz9NrYcjWGg1KwkiGug%3D%3D",
+      "job_id": "4403952343"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst, New Grad",
+      "company": "Jobright.ai",
+      "location": "United States",
+      "listed_text": "2 hours ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-new-grad-at-jobright-ai-4403956889?position=5&pageNum=10&refId=NuctxDh7DBGYqzbPUupf3g%3D%3D&trackingId=PkBzP5ZLrXRsXQus9mPDng%3D%3D",
+      "job_id": "4403956889"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Lead Data Analyst",
+      "company": "Vernovis",
+      "location": "Covington, KY",
+      "listed_text": "19 minutes ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/lead-data-analyst-at-vernovis-4392350611?position=6&pageNum=10&refId=NuctxDh7DBGYqzbPUupf3g%3D%3D&trackingId=wSL2SuNnHVj00ZjXgR2sPw%3D%3D",
+      "job_id": "4392350611"
+    },
+    {
+      "keyword": "Data Analyst",
+      "title": "Data Analyst",
+      "company": "TalentAlly",
+      "location": "Davidson, NC",
+      "listed_text": "1 hour ago",
+      "listed_date": "2026-04-21",
+      "url": "https://www.linkedin.com/jobs/view/data-analyst-at-talentally-4404823445?position=10&pageNum=10&refId=NuctxDh7DBGYqzbPUupf3g%3D%3D&trackingId=BO8a4G9k1lEk2bdK0jpeAA%3D%3D",
+      "job_id": "4404823445"
+    }
+  ]
+}
